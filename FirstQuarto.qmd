@@ -1,0 +1,13 @@
+---
+title: "FirstQuarto"
+date: 2026-01-07
+format: gfm
+---
+
+#FirstQuarto ##ds4eeb
+
+coding is *challenging* but **fun** with others.
+
+```{r}
+10+20
+```
